@@ -1,0 +1,47 @@
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background: #1e1e1e;
+  color: #fff;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.sidebar h2 {
+  font-size: 1.4rem;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: bold;
+  color: #f1f1f1;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 12px 20px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 8px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.sidebar ul li:hover {
+  background: #333;
+  transform: translateX(5px);
+}
+
+.sidebar ul li.active {
+  background: #007bff;
+  font-weight: bold;
+}
+
+.sidebar ul li .icon {
+  width: 20px;
+  font-size: 1.2rem;
+}
