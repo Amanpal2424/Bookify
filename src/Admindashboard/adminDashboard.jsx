@@ -1,7 +1,7 @@
 import React from "react";
 // import Image from '../assets/bg.2.jpg';
 // import { useNavigate } from "react-router-dom";
-import Sidebar from "./sidebar";
+import Sidebar from "./Sidebar";
 
 
 const Welcome = () => {
